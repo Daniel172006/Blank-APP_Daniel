@@ -1,7 +1,13 @@
 {
+<<<<<<< HEAD
   "name": "ionic-sidemenu",
   "integrations": {
     "capacitor": {}
   },
   "type": "angular"
+=======
+  "name": "ionic-app-base",
+  "integrations": {},
+  "type": "angular-standalone"
+>>>>>>> 8264154f7f3776a9fe307f4805a895c1b1c6a690
 }

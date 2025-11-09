@@ -13,7 +13,10 @@
         "plugin:@angular-eslint/template/process-inline-templates"
       ],
       "rules": {
+<<<<<<< HEAD
         "@angular-eslint/prefer-standalone": "off",
+=======
+>>>>>>> 8264154f7f3776a9fe307f4805a895c1b1c6a690
         "@angular-eslint/component-class-suffix": [
           "error",
           {

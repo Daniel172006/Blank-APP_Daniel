@@ -1,3 +1,7 @@
 {
+<<<<<<< HEAD
   "typescript.preferences.autoImportFileExcludePatterns": ["@ionic/angular/common", "@ionic/angular/standalone"]
+=======
+  "typescript.preferences.autoImportFileExcludePatterns": ["@ionic/angular/common", "@ionic/angular"]
+>>>>>>> 8264154f7f3776a9fe307f4805a895c1b1c6a690
 }
